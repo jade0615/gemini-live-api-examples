@@ -122,5 +122,7 @@ async def websocket_endpoint(websocket: WebSocket):
 if __name__ == "__main__":
     import uvicorn
 
+import utils.transport
+import utils.session
     port = int(os.getenv("PORT", 8000))
     uvicorn.run(app, host="localhost", port=port)
